@@ -1,6 +1,6 @@
 # WordPress Landing Page Project
 
-![Landing Page Preview](01. BalaChaw.png) 
+![Landing Page Preview](01.%20BalaChaw.png) 
 
 This project sets up a **high-converting WordPress landing page** using **CartFlows** and **Elementor Pro**.  
 It includes the necessary plugins, a JSON template for design import, and setup instructions.
